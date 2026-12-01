@@ -136,6 +136,89 @@ body {
   color: var(--pearl-white);
 }
 
+/* Symmetrical Government-Style Header */
+.tricolor-strip {
+  height: 4px;
+  background: linear-gradient(90deg, #ff9933 0%, #ff9933 33.3%, #ffffff 33.3%, #ffffff 66.6%, #138808 66.6%, #138808 100%);
+}
+
+.gov-top-bar {
+  background: linear-gradient(90deg, var(--royal-950), var(--royal-800), var(--royal-950));
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 7px 0;
+}
+
+.gov-top-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.gov-header-wrap {
+  padding: 16px 0 8px;
+}
+
+.gov-header-grid {
+  display: grid;
+  grid-template-columns: 104px 1fr 104px;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 24px;
+  border-radius: var(--radius-lg);
+}
+
+.emblem-box {
+  width: 104px;
+  height: 104px;
+  padding: 10px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(37, 99, 235, 0.16);
+  box-shadow: 0 8px 20px rgba(12, 36, 89, 0.07);
+  display: grid;
+  place-items: center;
+}
+
+.emblem-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.gov-title-block {
+  text-align: center;
+}
+
+.gov-kicker {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--royal-700);
+  margin-bottom: 4px;
+}
+
+.gov-title-block h1 {
+  margin: 0 0 4px;
+  font-size: clamp(1.25rem, 2.5vw, 1.9rem);
+  line-height: 1.2;
+  color: var(--royal-950);
+  letter-spacing: -0.02em;
+}
+
+.gov-title-block p {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ink-700);
+}
+
 /* Navbar */
 .navbar-wrap {
   position: sticky;
@@ -915,6 +998,24 @@ body {
 }
 
 @media (max-width: 760px) {
+  .gov-top-inner {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .gov-header-grid {
+    grid-template-columns: 64px 1fr 64px;
+    gap: 12px;
+    padding: 12px 14px;
+  }
+
+  .emblem-box {
+    width: 64px;
+    height: 64px;
+    padding: 6px;
+    border-radius: 12px;
+  }
+
   .nav-links,
   .nav-cta {
     display: none;
